@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Deduper",
+  "version": "1.0.0",
+  "description": "Switches to an already-open matching tab instead of opening a duplicate, unless opened twice within 1 minute.",
+  "permissions": ["tabs", "storage"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}

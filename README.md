@@ -1,5 +1,7 @@
 # Tab Deduper (Chrome Extension)
 
+![Tab Deduper overview](screenshot.png)
+
 By default, whenever any tab navigates to a URL that is already open (in a new tab or an existing tab), this extension switches focus to the existing tab instead of leaving a duplicate open (new tabs are closed; existing tabs step back to their previous page).
 
 If you insist (open the same URL a **2nd time within 1 minute**), it opens a small confirmation popup asking **"Do you want a second tab?"** so you can either open the duplicate tab or keep the existing one.

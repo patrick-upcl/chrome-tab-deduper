@@ -6,8 +6,9 @@ By default, whenever any tab navigates to a URL that is already open (in a new t
 
 If you insist (open the same URL a **2nd time within 1 minute**), it opens a small confirmation popup asking **"Do you want a second tab?"** so you can either open the duplicate tab or keep the existing one.
 
-## Install / Reload in Chrome
+## Install in Chrome (no `git clone` needed)
 
-1. Open `chrome://extensions`
-2. Enable **Developer mode** (top right)
-3. Click **Load unpacked** and select `/Users/patrick/git/chrome-tab-deduper` (or click **Reload** on the extension card after updates)
+1. Download **`tab-deduper-v1.1.1.zip`** from the [latest GitHub Release](https://github.com/patrick-upcl/chrome-tab-deduper/releases/latest) and unzip it
+2. Open `chrome://extensions`
+3. Enable **Developer mode** (top right)
+4. Click **Load unpacked** and select the unzipped folder
